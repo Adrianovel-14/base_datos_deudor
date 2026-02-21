@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.spec
+
+# Virtual environments
+venv/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# PyInstaller
+*.manifest
+*.log
+
+# Excel outputs / generated reports
+creditos_vencidos_*.xlsx
+
+# IDEs
+.vscode/
+.idea/
+
+# Misc
+migrations/backup_*.sql

@@ -1,0 +1,3 @@
+ALTER TABLE credito
+ADD COLUMN interes DECIMAL(5,2) DEFAULT 12.00;
+

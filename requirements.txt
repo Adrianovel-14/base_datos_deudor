@@ -1,0 +1,9 @@
+# Gestión de Deudores - Dependencias
+# Instalar con: pip install -r requirements.txt
+
+# Conector MySQL
+mysql-connector-python>=8.0.0
+python-dateutil>=2.8.0
+pandas>=1.0.0
+openpyxl>=3.0.0
+tkcalendar>=1.6.1
