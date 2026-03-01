@@ -1,3 +1,19 @@
+# Gestión De Deudores
+
+Pequeña aplicación para gestionar créditos, pagos y deudores.
+
+Instrucciones rápidas:
+
+- Crear entorno virtual: `python -m venv venv`
+- Activar (Windows): `venv\Scripts\activate`
+- Instalar dependencias: `pip install -r requirements.txt`
+- Inicializar base de datos: `python setup_database.py`
+
+Para subir a GitHub:
+
+1. `git init`
+2. `git add . && git commit -m "Initial commit"`
+3. Usar `gh repo create` o crear el repo en la web y `git push -u origin main`
 # Aplicativo para Gestion para Gestion de Sobretiempos
 
 Aplicación de escritorio para la gestión de deudores, créditos y pagos (adaptada para gestión de sobretiempos) desarrollada con Python, Tkinter y MySQL.

@@ -1,3 +1,34 @@
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Database files
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# PyInstaller
+*.spec
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
