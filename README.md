@@ -14,7 +14,7 @@ Para subir a GitHub:
 1. `git init`
 2. `git add . && git commit -m "Initial commit"`
 3. Usar `gh repo create` o crear el repo en la web y `git push -u origin main`
-# Aplicativo para Gestion para Gestion de Sobretiempos
+# Aplicativo para Gestion de Deudores
 
 Aplicación de escritorio para la gestión de deudores, créditos y pagos (adaptada para gestión de sobretiempos) desarrollada con Python, Tkinter y MySQL.
 
